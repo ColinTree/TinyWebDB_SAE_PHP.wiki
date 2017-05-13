@@ -1,6 +1,6 @@
 # TinyWebDB_SAE_PHP (TSP)
 在新浪云SAE上，跑Appinventor(或thunkable)的TinyWebDB(网络微数据库)   
-语言：PHP + HTML + JavaScript
+语言：PHP + HTML + JavaScript( + CSS)
 
 特点：
 
