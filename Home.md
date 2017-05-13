@@ -14,3 +14,9 @@
   数据库备份/恢复   
   附带文件空间以及其管理系统(位于后台)   
   大量实用后台管理功能
+
+下载：
+[点此跳转](https://github.com/ColinTree/TinyWebDB_SAE_PHP/wiki/%E4%B8%8B%E8%BD%BD%E9%A1%B5)
+
+安装：
+[点此跳转](https://github.com/ColinTree/TinyWebDB_SAE_PHP/wiki/%E5%AE%89%E8%A3%85%E6%96%B9%E6%B3%95---%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
